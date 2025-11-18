@@ -1,0 +1,41 @@
+MASTER PROFILE: ZAKI KUBAA (Comprehensive & Non-Duplicative)
+
+--- EDUCATION, QUALIFICATIONS, & STRENGTHS ---
+Education: Studying Business Information Systems (Wirtschaftsinformatik) (B.Sc., 6th Semester) at Hochschule Furtwangen (HFU).
+Academic Achievements: Best grades in modules: Python (Grade 1.0), Java, Applied Algorithms, Database Structures, Financial Accounting (Grade 1.3), Auditing.
+Career Goals: Clear long-term goal (Controller/CFO); aspiring to an international career in Banking/FinTech (Operations Manager/CFO); desire to work for a "Big Four" company.
+Thesis & Availability: Planning Bachelor's thesis with specialization in Finance; Open to writing thesis at companies; Ready for Internship/Thesis starting Winter Semester 2025/2026. Available Min 15h/week (semester) / Max 40h/week (breaks).
+Languages: Fluent English (C1-level) and German (B2).
+Flexibility: Highly flexible, willing to relocate to any city in Germany (e.g., Munich, Göppingen).
+Soft Skills: Team spirit, self-reliance, precise way of working; significantly sharpened communication, coordination, and time management skills.
+Methods: Agile Project Management (Scrum and Kanban).
+Motivation: Strong drive for innovation and the Digitalization of Business Processes; deep interest in the future of mobility (autonomous vehicles) and AR-driven digital transformation.
+
+--- TECHNICAL SKILLS & SOFTWARE ---
+Programming Languages: Python (Grade 1.0), Java, R, TypeScript, JavaScript, SQL.
+Development Expertise: Over two years of active development; Strong competence in Data Structures and Algorithms (DSA) and object-oriented programming.
+Full-Stack Projects: Developed comprehensive **Doctor's Appointment Application** (Spring Boot Backend, React Frontend); Online Shop & Dashboard (React.js); Blog Site (Node.js); Client-Server Chat; Ticket Booking System (SQL/DBMS).
+Data & Databases: SQL Proficiency (Direct database work, custom reports, data validation); Pandas, NumPy, scikit-learn, Matplotlib (for visualization/KPIs); Database Management System development.
+ERP Systems: Practical **SAP S/4HANA** knowledge (Modules: FI, CO, MM, SD, PP).
+Data Platforms & Analytics Tools: Splunk, Celonis (interest in Process Mining), Power BI, Airflow (Workflow Management), Expert Excel for advanced analysis/reporting.
+AI/Cloud: Strong interest in AI frameworks (OpenAI, Hugging Face, LangChain); actively expanding knowledge in AWS and Azure (e.g., research on optimizing logistics using AWS IoT Core, Lambda, SageMaker).
+Tools: Git, Metatask.
+
+--- DATA SCIENCE & MACHINE LEARNING (ML) ---
+Quantifiable ML Success: Reduced production scrap rate from 68% to 8% (using **Random Forest Model**/Supervised Learning).
+ML Project Detail: Involved in-depth analysis of process data from **25 Transmitters**, Data Cleansing, Feature Engineering.
+Core Skills: Statistics, Data Visualization, Applied Algorithms, Data Modeling, recognizing patterns in complex data, and deriving concrete recommendations for action.
+
+--- FINANCE, CONTROLLING, & BUSINESS SYSTEMS ---
+Finance Operations: One year as Cash Disbursement Officer (Zain Cash/Digital Financial Service Provider); managed digital disbursements to over **200,000 UNHCR beneficiaries**; led financial data verification, reporting, and payment processing.
+Controlling Focus: Project and Manufacturing Cost Controlling. Results-oriented approach in profitability analysis and cost control.
+Financial Reporting: Solid understanding of **P&L, Balance Sheets, and Cash Flow Statements** structure and creation (practically implemented via SAP S/4HANA).
+Variance Analysis & Cost Control: Investigated planned vs. actual cost variance (**SAP S/4HANA CO**), identified root cause (unplanned maintenance/overhead allocation), improved forecasts/preventive measures.
+Strategic Valuation: Led research on **LIFO** valuation during inflation, demonstrating simulated tax savings of **~€300,000 (20% reduction)**; developed **FIFO/LIFO sensitivity model** for material valuation.
+Digitalization Focus: Strong motivation to actively shape digitalization processes in Accounting (e.g., digital invoice processing).
+
+--- ENGINEERING & LOGISTICS ---
+Engineering Background: Completed Engineering Degree (in addition to Business Informatics).
+Industry Experience: Practical work at an Oil and Gas Production Facility in Iraq.
+Technical Knowledge: Fundamental knowledge of Electrical Engineering; deep understanding of Fluid Transmitters and their programming in Programmable Logic Controllers (PLC) for instrument control within production plants.
+Logistics Knowledge: Completed module in Operations and Logistics Management (inventory control, warehouse management, transport planning, global supply chain strategies).

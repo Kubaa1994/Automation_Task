@@ -1,0 +1,45 @@
+PLAIN TEXT VERSION OF JOB DESCRIPTION
+
+About the job
+
+Your tasks:
+
+You will be an active part of the team from day one and take on responsible tasks immediately. We are looking for someone who not only wants to learn but already has experience, for example through personal software projects, previous work experience, or demanding internships. These tasks are waiting for you:
+
+You develop new features in the frontend using Vue.js and in the backend using PHP and Symfony for our ERP, shipping, and POS systems.
+You ensure fast, intuitive user interfaces and stable API endpoints that are easy to use.
+You work closely with UX/UI design, QA, and product management to create solutions that are technically excellent and user-friendly.
+You are involved in all stages of the development process, from idea to implementation to go-live.
+You contribute your ideas during architecture decisions and help to continuously improve our tech stack and workflows.
+
+What you bring:
+
+You are currently studying computer science or a similar field.
+You have practical programming experience, for example through your own projects, part-time jobs, internships, or open-source contributions.
+Programming is your passion, and you work on software development even outside your studies.
+You have strong German and English skills in spoken and written form.
+
+You have solid knowledge in at least one of the following areas:
+iOS (Swift, UIKit)
+Frontend or web development (HTML, CSS, JavaScript, PHP)
+Web applications (PHP, MySQL, JavaScript)
+Cloud or DevOps (Kubernetes, Docker, TypeScript)
+
+What we offer:
+
+Attractive pay starting at 17.50 euros per hour and a flexible work model combining remote work and office life.
+A new laptop (MacBook Pro or high-quality Linux device) and noise-cancelling headphones if desired.
+Regular team events such as summer parties, ski trips, bike tours, football tournaments, LAN parties, and meetups.
+Access to the mental health platform nilo.health and a subsidized EGYM Wellpass membership for only 15 euros per month, allowing you to train in many gyms and sports facilities across Germany.
+Responsibility from day one, where you can bring in your experience and ideas and actively shape your job.
+Interesting training opportunities, including annual conference visits even abroad.
+A strong focus on code quality, working with code reviews and automated tests.
+A dynamic team with a startup atmosphere, open communication, cooperation across departments, and a fun, friendly environment.
+A cool startup office in Darmstadt including everything from fruit baskets to table tennis, rooftop terraces, and a large kitchen.
+
+About us:
+
+Pickware is the leading ERP system for fast-growing e-commerce brands on Shopify or Shopware with their own warehouse.
+More than 1,200 shops, including major brands such as Vicinity, Pegador, and No Cosmetics, ship thousands of orders every day using our WMS app, which is very easy to use and communicates seamlessly with the shop.
+Our philosophy is to develop smart solutions that make daily work easier for our customers so they can focus on what matters: their growth.
+We work together as equals, everyone contributes their strengths, and we have a lot of fun doing so. Communication is important to us, both internally and with customers and partners. We are motivated, creative, and always ready to reach the next level together.
